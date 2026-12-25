@@ -315,6 +315,7 @@ $$\boxed{\enspace v = \lim_{\Delta t \to 0} \frac{\Delta s}{\Delta t} = \frac{ds
 > কোনো বস্তু নির্দিষ্ট দিকে সমান সময়ে সমান দূরত্ব অতিক্রম করলে তার বেগকে **সমবেগ** বলে।
 
 $$\boxed{\enspace s = vt \enspace}$$
+
 ---
 
 ### ২. সমত্বরণের গতির সূত্রসমূহ
@@ -7536,4 +7537,3 @@ $$\boxed{\enspace \tan\theta_0 = \frac{4H}{R} \enspace}$$
 > দুটি সমীকরণের অনুপাত থেকে নিক্ষেপণ কোণ নির্ণয়ের ক্ষেত্রে:
 > $$\frac{(ii)}{(i)} \implies \tan\theta_0 = \frac{300}{500} = \frac{3}{5}$$
 > $$\implies \theta_0 = \tan^{-1}\!\left(\frac{3}{5}\right) = \boxed{\enspace 30.96^\circ \enspace}$$
-
